@@ -1,4 +1,4 @@
 Server
-createPlayer -> 
-addPlayer -> updateplayerlist
-removePlayer -> updatepla
+
+createPlayer -> addPlayer -> updateplayerlist
+removePlayer -> updateplayerlist
