@@ -1,4 +1,3 @@
-[back to Wiki Home](https://github.com/caseyvangroll/settlers-of-catan/wiki)
 |Game||
 |-|-|
 | _players_ | List<Player> |
@@ -41,3 +40,5 @@
 |Deck||
 |-|-|
 | _cards_ | OrderedSet< Card<Development> > |
+
+[back to Wiki Home](https://github.com/caseyvangroll/settlers-of-catan/wiki)
