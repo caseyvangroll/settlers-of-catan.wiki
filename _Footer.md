@@ -1,0 +1,1 @@
+[back to Wiki Home](https://github.com/caseyvangroll/settlers-of-catan/wiki)
