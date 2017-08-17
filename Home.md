@@ -25,4 +25,4 @@
 [flow of game]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/Flow-of-Game>
 [sizing math]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/Sizing-Math>
 [board ids]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/Board-IDs>
-[chat mock-up]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/chat-mockup>
+[chat mock-up]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/chat-mock-up>
