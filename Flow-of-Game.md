@@ -25,3 +25,5 @@
 
 ## MISC
 - Remove players (quit/boot) - their stuff just stays there and they no longer have turns
+
+[back to Wiki Home](https://github.com/caseyvangroll/settlers-of-catan/wiki)
