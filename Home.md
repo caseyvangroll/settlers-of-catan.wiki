@@ -1,24 +1,24 @@
 # *Welcome to the Settlers of Catan Wiki!*
 
 
-## * * **Big Picture** * *
-##### [Server Model]
-   - *System of classes of the server.*
-##### [Game Model]
-   - *System of classes of the game.*
-##### [Flow of Game]
-   - *Events that take place in the game, and interactions they spawn.*
+# * * **Big Picture** * *
+#### [Server Model]
+- *System of classes of the server.*
+#### [Game Model]
+- *System of classes of the game.*
+#### [Flow of Game]
+- *Events that take place in the game, and interactions they spawn.*
 
-### UI Resources
-###### [Chat Mock-up]
+## **UI Resources**
+#### [Chat Mock-up]
 - *End-goal look and feel for chat sidebar.*
 
 
-### Small Picture
+### **Small Picture**
 ###### [Sizing Math]
-   - *Math for universal sizing based on resource edge-length*
+- *Math for universal sizing based on resource edge-length*
 ###### [Board IDs]
-   - *Static IDs of resources and vertices*
+- *Static IDs of resources and vertices*
 
 [game model]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/Domain-Model>
 [server model]: <https://github.com/caseyvangroll/settlers-of-catan/wiki/System-Model>
