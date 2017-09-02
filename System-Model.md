@@ -4,14 +4,14 @@
 - Serve entry page, game, and logs
 
 #### **Socket**
-- Receive & validate command
-- Save state in database, execute
-  - Failure - return error, restore state
-  - Success - return success, save & broadcast new state  
+- Receive & validate commands
+- Send to game, and broadcast responses
+  
 ***
 # **Game**
-- Receive all commands from clients - authenticate - validate form - issue to server - return response
-- Broadcast game updates to all clients
+- Receive all commands from sockets.js
+   -  Attempt to perform, and return new game state (and error if any)
+
 ***
 # **Client**
 -  Connect (REST)
